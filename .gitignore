@@ -1,0 +1,47 @@
+## .NET Core
+*.user
+*.userosscache
+*.sln.docstates
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+.vs/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Build results
+build/
+bld/
+
+## Visual Studio files
+.vs/
+*.suo
+*.ntvs_analysis.dat
+*.njsproj
+*.sln
+*.sw?
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Secrets / local config
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+## SQLite database (runtime artifact)
+*.db
+*.db-shm
+*.db-wal
+
+## NuGet packages
+packages/
+.nuget/
+
+## Rider
+.idea/
